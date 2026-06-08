@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Central</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f5f1eb;
+            color:#333;
+        }
+
+        .navbar{
+            background:#3e2723;
+            color:white;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:28px;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            transition:0.3s;
+        }
+
+        .menu a:hover{
+            color:#d7b899;
+        }
+
+        .hero{
+            height:80vh;
+            background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+            url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content h2{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#c89b6d;
+            color:white;
+            text-decoration:none;
+            padding:12px 25px;
+            border-radius:30px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#a8794d;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:60px 0;
+        }
+
+        .titulo{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:35px;
+            color:#3e2723;
+        }
+
+        .cardapio{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:25px;
+        }
+
+        .item{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,.1);
+            transition:0.3s;
+        }
+
+        .item:hover{
+            transform:translateY(-8px);
+        }
+
+        .item h3{
+            color:#3e2723;
+            margin-bottom:10px;
+        }
+
+        .item p{
+            color:#666;
+        }
+
+        footer{
+            background:#3e2723;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">☕ Cafeteria Central</h1>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>O melhor café da cidade</h2>
+            <p>Sabor, aroma e momentos inesquecíveis.</p>
+            <a href="#cardapio" class="btn">Ver Cardápio</a>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <h2 class="titulo" id="cardapio">Nosso Cardápio</h2>
+
+        <section class="cardapio">
+
+            <div class="item">
+                <h3>☕ Café Expresso</h3>
+                <p>Intenso e aromático.</p>
+            </div>
+
+            <div class="item">
+                <h3>🥛 Capuccino</h3>
+                <p>Cremoso e delicioso.</p>
+            </div>
+
+            <div class="item">
+                <h3>🧀 Pão de Queijo</h3>
+                <p>Quentinho e crocante.</p>
+            </div>
+
+            <div class="item">
+                <h3>🍫 Bolo de Chocolate</h3>
+                <p>Feito diariamente.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Cafeteria Central - Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
